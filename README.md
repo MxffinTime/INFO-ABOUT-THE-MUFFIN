@@ -27,3 +27,8 @@
 <p align="center">Mostly in — Heta/hetalia area</p>
 <p align="center"> Other — Osc area, CAV area </p>
 <p align="center"> ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹ </p>
+
+<h1 align="center"> σтнєя </h1>
+<p align="center"> ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹ </p>
+<p align="center"><a href="https://muffinsawsome.straw.page/">Strawpage</a></p>
+<p align="center"> ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹ </p>
