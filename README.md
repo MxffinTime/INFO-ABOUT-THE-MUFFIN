@@ -14,3 +14,8 @@
 <p align="center"> ③ — Stranger things </p>
 <p align="center"> ④ — CAV </p>
 <p align="center"> ⑤ — and many more! </p>
+
+<h1 align="center"> ρσηу тσωη ѕρσтѕ </h1>
+<p align="center"> I'm mostly around my friends but a slight chance where ill be sitting alone! heres the spots/area you might find me: </p>
+<p align="center">Mostly in — Heta/hetalia area</p>
+<p align="center"> Other — Osc area, CAV area </p>
